@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+Thumbs.db
+# Never commit model weights or generated audio
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.wav
+*.mp3
+*.flac
+models/
+output/
